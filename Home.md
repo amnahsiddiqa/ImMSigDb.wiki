@@ -6,7 +6,7 @@ ImmuneData is a NoSQL document-oriented database created using Cloud Firestore.
 
 
 
-***
+
 **To import mummichog models**
 To download the data together with mummichog v1 src (v2 changed to JSON strings; this one is native Python):
 https://pypi.org/project/mummichog1/#files
