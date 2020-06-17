@@ -1,7 +1,5 @@
-Creating venv for SDK installation and other cloud thingies!
-
 ImmuneData--Database
-ImmuneData is a NoSQL document-oriented database created using Cloud Firestore.
+ImmuneData is a NoSQL document-oriented database created using Cloud Firestore(Intro to Firestore on (https://firebase.google.com/docs/firestore or https://github.com/amnahsiddiqa/Lab01/wiki/Firestore ).
 
 
 
