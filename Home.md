@@ -7,26 +7,21 @@ ImmuneData is a NoSQL document-oriented database created using Cloud Firestore(I
 
 ***
 
-To download the data together with mummichog v1 src (v2 changed to JSON strings; this one is native Python):
-https://pypi.org/project/mummichog1/#files
-
-`shuzhao@N8:~/play/mummichog1$ ls`
-
-`base.py          config.py               __init__.py  ng_modularity.py  reporting.py`
-`command_line.py  functional_analysis.py  main.py      pydata            websnippets.py`
-
+Test info
 
 ***
 **Details on Added Data**
 
-**To import InnateDB models**
-1- GraphXGML files downloaded from InnateDB for 22 pathways (11 Homo sapiens, 11 Mus musculus)
-2- Scripts for all the cleaning of the files to updating on Firestore is in .ipynbfiles under names
-    -
-    -
+* InnateDB models
+  - GraphXGML files downloaded from InnateDB for 22 pathways (11 Homo sapiens, 11 Mus musculus)
+  - Scripts for all the cleaning of the files to updating on Firestore is in .ipynbfiles under names
+     - test
+     - test
 
 
 * DC-Modules -- from Tmod package - updated
+  - test description
+    - test name
 
   
 
