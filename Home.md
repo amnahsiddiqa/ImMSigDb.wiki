@@ -5,7 +5,8 @@ ImmuneData is a NoSQL document-oriented database created using Cloud Firestore(I
 
 
 
-**To import mummichog models**
+***
+
 To download the data together with mummichog v1 src (v2 changed to JSON strings; this one is native Python):
 https://pypi.org/project/mummichog1/#files
 
@@ -18,16 +19,18 @@ https://pypi.org/project/mummichog1/#files
 ***
 **Details on Added Data**
 
-* Innate DB 
+**To import InnateDB models**
+1- GraphXGML files downloaded from InnateDB for 22 pathways (11 Homo sapiens, 11 Mus musculus)
+2- Scripts for all the cleaning of the files to updating on Firestore is in .ipynbfiles under names
+    -
+    -
 
-  Version date etc
-  Other details--process/codes for extraction/updation in one go-- 
 
-* DC -Modules -- George weinstock package/? 
+* DC-Modules -- from Tmod package - updated
 
   
 
-*  Nature immunology review
+*  Nature immunology review John Wherry, U penn,  immunotherapy gene sets
 
  
 
