@@ -33,5 +33,8 @@ Get help form [this page](https://help.github.com/en/github/writing-on-github/ba
 
 ## Future modeling
 
+*  Monaco et al 2019-- cell reports rna seq deconvolution data 
+
+*  scRNA seq---Pipeline (GitHub--pipeline--working) ---prediction --data sets ---- using GRN inference algorithms 
 
 ***
