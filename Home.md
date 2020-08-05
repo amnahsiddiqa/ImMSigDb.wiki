@@ -5,11 +5,7 @@ ImmuneData is a NoSQL document-oriented database created using Cloud Firestore [
 
 
 
-***
 
-Get help form [this page](https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax#styling-text) 
-
-***
 **Details on Added Data**
 
 * InnateDB models
