@@ -1,4 +1,4 @@
-Steve has already a good description [here](https://github.com/steviep42/immport/wiki/Installing--Google-SDK) for installing GCP SDK or a detailed description can be viewed [here](https://cloud.google.com/sdk/docs/quickstart-macos)
+Steve has already a good description [here](https://github.com/steviep42/immport/wiki/Installing--Google-SDK) for installing GCP SDK or a detailed description from GCP can be viewed [here](https://cloud.google.com/sdk/docs/quickstart-macos)
 
 # So now that we have installed SDK 
 
