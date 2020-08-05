@@ -19,6 +19,7 @@ A short summary of steps for getting started is below:
 
 
 3. Create a separate venv for working with and activate it GCP SDK 
+
         $conda create -n yourenvname python=3.7 anaconda
         $source activate yourenvname
 
@@ -29,6 +30,10 @@ You have to activate your venv every time you start a new session explicitly by 
 4. Install your required packages in your new venv by using command 
         
          $conda install -n yourenvname [package]
+
+5. For deactivating a venv: 
+
+         $conda deactivate
 
 5. Because I have already many venvs and I often have to check the full venvs list for activating one of them which can be done by typing in terminal:
 
