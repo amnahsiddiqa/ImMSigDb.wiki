@@ -25,22 +25,24 @@ A short summary of steps for getting started is below:
 
 You have to activate your venv every time you start a new session explicitly by source activating your venv.
 
+4. For checking the packages already installed in your venv after source activating it type : 
+        
+         $conda list 
 
-
-4. Install your required packages in your new venv by using command or directly activating your venv and then doing normal installations: 
+5. Install your required packages in your new venv by using command or directly activating your venv and then doing normal installations: 
         
          $conda install -n yourenvname [package]
 
-For using firebase I did:  
+   For using firebase I did:  
 
          $source activate yourenvname
          $sudo pip install firebase-admin
 
-5. For deactivating a venv (no need of venv name): 
+6. For deactivating a venv (no need of venv name): 
 
          $conda deactivate
 
-5. Because I have already many venvs and I often have to check the full venvs list for activating one of them which can be done by typing in terminal:
+7. Because I have already many venvs and I often have to check the full venvs list for activating one of them which can be done by typing in terminal:
 
         $conda env list 
 
