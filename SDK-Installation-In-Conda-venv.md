@@ -4,15 +4,35 @@ My personal preference is to create a virtual environment (VENV) for each python
 
 In this case I started with python 2.7 and later in the time I get to know that string handling in python 2.7 is causing trouble in GCP SDK Firebase client library by treating them as blobs - So I switched to python 3.7.x.
 
+A helpful comprehensively described resource for conda venvs is [here](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#)  
 
- 
-`conda -V `
-`conda 4.8.3`
+A short summary of steps for getting started is below:
+
+1. Check the conda version installed by typing in terminal client: 
+
+        $conda -V 
+        conda 4.8.3
+
+2. Check for updates and upadate the packages if necessary by typing y to proceed.
+
+        $conda update conda 
+
+
+3. Create a separate venv for working with and activate it GCP SDK 
+        $conda create -n yourenvname python=3.7 anaconda
+        $source activate yourenvname
+
+You have to activate your venv every time you start a new session explicitly by source activating your venv.
 
 
 
+4. Install your required packages in your new venv by using command 
+        
+         $conda install -n yourenvname [package]
 
+5. Because I have already many venvs and I often have to check the full venvs list for activating one of them which can be done by typing in terminal:
 
+        $conda env list 
 
 
 
