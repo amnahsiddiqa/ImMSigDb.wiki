@@ -1,6 +1,7 @@
-#Have to add details of setting up Conda venn and installing sdk and using GCP download from it
+Steve has already a good description [here] (https://github.com/steviep42/immport/wiki/Installing--Google-SDK) for installing GCP SDK or a detailed description can be viewed [here]  (https://cloud.google.com/sdk/docs/quickstart-macos)
 
-# SO now that you have installed SDK https://cloud.google.com/sdk/docs/quickstart-macos
+# So now that we have installed SDK 
+
 To list accounts whose credentials are stored on the local system:
 gcloud auth list
 
