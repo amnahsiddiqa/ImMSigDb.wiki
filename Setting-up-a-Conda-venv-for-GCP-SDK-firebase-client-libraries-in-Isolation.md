@@ -27,11 +27,16 @@ You have to activate your venv every time you start a new session explicitly by 
 
 
 
-4. Install your required packages in your new venv by using command 
+4. Install your required packages in your new venv by using command or directly activating your venv and then doing normal installations: 
         
          $conda install -n yourenvname [package]
 
-5. For deactivating a venv: 
+For using firebase I did:  
+
+         $source activate yourenvname
+         $sudo pip install firebase-admin
+
+5. For deactivating a venv (no need of venv name): 
 
          $conda deactivate
 
