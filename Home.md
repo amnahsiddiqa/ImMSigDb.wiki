@@ -27,9 +27,10 @@ ImmuneData is a NoSQL document-oriented database created using Cloud Firestore [
 
 * CELL MARKER DB 
 
-## Future modeling
+* Monaco et al 2019-- cell reports rna seq deconvolution data
 
-*  Monaco et al 2019-- cell reports rna seq deconvolution data 
+***
+## Future modeling
 
 *  scRNA seq---Pipeline (GitHub--pipeline--working) ---prediction --data sets ---- using GRN inference algorithms 
 
