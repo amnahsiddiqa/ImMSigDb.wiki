@@ -3,13 +3,57 @@
 
 # Data Description:
 
-Downloaded Files From Source:
-* 04
+Four files Downloaded Files From Source:
  
+   1. All cell markers	All cell markers of different cell types from different tissues in human and mouse.
+       (This is a superset of three files below--Have some confusion on its integration like how they did it --- will get back later to                  check)--local filename **(AllCellMarkers08062020.tsv)**
+
+   2. Human cell markers	Cell markers of different cell types from different tissues in human.	--local filename  **(HumanCellMarkers_08062020.tsv)**
+
+   3. Mouse cell markers	Cell markers of different cell types from different tissues in mouse.	--local filename **(MouseCellMarkers_08062020.tsv)** 
+
+   4. Single cell markers	Cell markers derived from single-cell sequencing researches in human and mouse.	 --local filename **(SingleCellMarkers08062020.tsv)**
+
 
 
 
 ***
+# Updates on GCP:
+
+Cleaning Done Things:
+
+* Just added ids for each file row for now -- Have not made sure how they overlap among super set and subset 
+   
+   1. All cell markers	-- 4126 sets/rows
+
+   2. Human cell markers -- 2871 sets/rows
+
+   3. Mouse cell markers -- 1054 sets/rows	
+
+   4. Single cell markers -- 538 sets/rows (both human/mouse)	
+
+
+Cleaning To dos: 
+
+* DTS: Ids thingie --- how they overlap among super set and subset 
+* how many genes present in each set could be added 
+* we want members genes as in Li_BTMS? Lets discuss it once for all for all project DBs--to follow unified standard 
+
+ 
+Note: All of these files with full content are up.
+
+***
+# Directory Tree on Synapse
+
+***
+
+# Scripts to Run -- Flow Diagram
+Note : Will combine in next flow script later -- Thats easy job
+
+
+
+***
+
 
 
 # Weblink:
@@ -25,7 +69,7 @@ Access database [here](Weblink: http://biocc.hrbmu.edu.cn/CellMarker/)
 * The reference Paper says though
 "The CellMarker resource will be updated four times per year, depending on the number of newly published literature, especially those with single-cell RNA sequencing experiments."
 
-* 2019-Paper Publish--So far looks like just one release
+* Paper Published in January 2019--So far looks like just one release.
 
 
 # Reference for Citation:
