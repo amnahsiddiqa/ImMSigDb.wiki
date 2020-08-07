@@ -44,14 +44,20 @@ Note: All of these files with full content are up.
 
 ***
 # Directory Tree on Synapse
+Data is in Synapse in this structure:
 
+       ├── CleanData
+       ├── ExtraThingies
+       ├── HumanBloodAnalysisData
+       ├── JsonFilesUploaded
+       ├── RawData
+       └── Scripts
 ***
 
 # Scripts to Run -- Flow Diagram
 Note : Will combine in next flow script later -- Thats easy job
 
-
-
+![](https://github.com/amnahsiddiqa/GCPFirebase_ImmuneCellSignaturesDatabase/blob/master/Workflow_CellMarker_20200807-v2.png)
 ***
 
 
