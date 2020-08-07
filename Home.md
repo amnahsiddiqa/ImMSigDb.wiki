@@ -17,7 +17,7 @@ ImmuneData is a NoSQL document-oriented database created using Cloud Firestore [
 * Monaco et al 2019-- cell reports rna seq deconvolution data
 * Human Cell Atlas
 
-#Ontologies to discuss
+**Ontologies to discuss**
 
 * CellPedia
 * Cell Ontology
