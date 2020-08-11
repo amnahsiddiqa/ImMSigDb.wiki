@@ -44,14 +44,16 @@ Note: All of these files with full content are up.
 
 ***
 # Directory Tree on Synapse
-Data is in Synapse in this structure:
+Data is up in Synapse:
 
-       ├── CleanData
-       ├── ExtraThingies
-       ├── HumanBloodAnalysisData
-       ├── JsonFilesUploaded
-       ├── RawData
-       └── Scripts
+        ├── CellMarker
+        │   ├── CleanData
+        │   ├── ExtraThingies
+        │   ├── HumanBloodAnalysisData
+        │   ├── JsonFilesUploaded
+        │   ├── RawData
+        │   └── Scripts
+
 ***
 
 # Scripts to Run -- Flow Diagram
