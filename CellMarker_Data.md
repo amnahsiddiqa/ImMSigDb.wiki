@@ -66,7 +66,7 @@ Note : Will combine in next flow script later -- Thats easy job
 
 # Weblink:
 
-Access database [here](Weblink: http://biocc.hrbmu.edu.cn/CellMarker/)
+Access CellMarker database here:  http://biocc.hrbmu.edu.cn/CellMarker/
 
 
 # License Type and Database Release Version Information:
