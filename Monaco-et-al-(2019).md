@@ -18,7 +18,7 @@ Other Linked Datasets to discuss:
   
 
 ## GCP Updates
- modules of cell type-specific — Up on GCP (From Supplementary Table3)
+ modules of cell type-specific genes — Up on GCP (From Supplementary Table3)
 
 ## Synapse Updates
 
