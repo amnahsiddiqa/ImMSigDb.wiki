@@ -6,7 +6,7 @@ Focussing on ImmuneSystem and Blood.
 06 projects-- all scRNAseq meta and raw data available on Cell Atlas -- But most likely have to create /take gene sets from publications tables/Supplementary files
 
 
-Have coarse grainy gone through them---will get back later
+Had birds eye view -- gone through them---will get back later
 
 ***
 # Updates on GCP:
