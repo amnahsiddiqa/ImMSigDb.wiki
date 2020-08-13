@@ -32,3 +32,7 @@ Other Linked Datasets to discuss:
 
 ## Citation
 Monaco, G., Lee, B., Xu, W., Mustafah, S., Hwang, Y. Y., Carre, C., ... & Zippelius, A. (2019). RNA-Seq signatures normalized by mRNA abundance allow absolute deconvolution of human immune cell types. Cell reports, 26(6), 1627-1640.
+
+## License
+
+No competing interests-- publication--Open access
