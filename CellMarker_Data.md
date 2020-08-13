@@ -56,7 +56,7 @@ Data is up in Synapse:
 
 ***
 
-# Scripts to Run -- Flow Diagram
+# Scripts to Run -- 
 Note : Will combine in next flow script later -- Thats easy job
 
 ![](https://github.com/amnahsiddiqa/GCPFirebase_ImmuneCellSignaturesDatabase/blob/master/Workflow_CellMarker_20200807-v2.png)
