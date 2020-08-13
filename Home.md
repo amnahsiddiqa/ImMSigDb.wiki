@@ -1,6 +1,6 @@
-Welcome to the GCPFirebase_ImmuneCellSignaturesDatabase wiki!
+Welcome to the GCPFirebase_ImmuneData wiki!
 ## ImmuneData--Database
-ImmuneData is a NoSQL document-oriented database created using Cloud Firestore [Intro to Firestore](https://firebase.google.com/docs/firestore) or [wiki of this git repo](https://github.com/amnahsiddiqa/GCPFirebase_ImmuneCellSignaturesDatabase/wiki) .
+ImmuneData is a NoSQL document-oriented database created using Cloud Firestore [Intro to Firestore](https://firebase.google.com/docs/firestore) or [wiki of this git repo](https://github.com/amnahsiddiqa/GCPFirebase_ImmuneData/wiki) .
 
 
 
@@ -13,7 +13,7 @@ ImmuneData is a NoSQL document-oriented database created using Cloud Firestore [
 * LI BTMs
 * DC-Modules
 * Nature immunology review John Wherry, U penn,  immunotherapy gene sets
-* [CELL MARKER DB](https://github.com/amnahsiddiqa/GCPFirebase_ImmuneCellSignaturesDatabase/wiki/CellMarker_Data)
+* [CELL MARKER DB](https://github.com/amnahsiddiqa/GCPFirebase_ImmuneData/wiki/CellMarker_Data)
 * Monaco et al 2019-- cell reports rna seq deconvolution data
 * Human Cell Atlas
 
