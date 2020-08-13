@@ -1,7 +1,7 @@
 
 
 
-# Data Description:
+## Data Description:
 
 Four Downloaded Files From Source:
  
@@ -18,7 +18,7 @@ Four Downloaded Files From Source:
 
 
 ***
-# Updates on GCP:
+## Updates on GCP:
 
 Cleaning Done Things:
 
@@ -43,7 +43,7 @@ Cleaning To dos:
 Note: All of these files with full content are up.
 
 ***
-# Directory Tree on Synapse
+## Directory Tree on Synapse
 Data is up in Synapse:
 
         ├── CellMarker
@@ -56,7 +56,7 @@ Data is up in Synapse:
 
 ***
 
-# Scripts to Run -- 
+## Scripts to Run -- 
 Note : Will combine in next flow script later -- Thats easy job
 
 ![](https://github.com/amnahsiddiqa/GCPFirebase_ImmuneCellSignaturesDatabase/blob/master/Workflow_CellMarker_20200807-v2.png)
@@ -64,12 +64,12 @@ Note : Will combine in next flow script later -- Thats easy job
 
 
 
-# Weblink:
+## Weblink:
 
 Access CellMarker database here:  http://biocc.hrbmu.edu.cn/CellMarker/
 
 
-# License Type and Database Release Version Information:
+## License Type and Database Release Version Information:
 
 * No other Info on website than:
   Copyright © College of Bioinformatics Science and Technology, Harbin Medical University. 
@@ -80,7 +80,7 @@ Access CellMarker database here:  http://biocc.hrbmu.edu.cn/CellMarker/
 * Paper Published in January 2019--So far looks like just one release.
 
 
-# Reference for Citation:
+## Reference for Citation:
 
 Zhang, X., Lan, Y., Xu, J., Quan, F., Zhao, E., Deng, C., ... & Ping, Y. (2019). CellMarker: a manually curated resource of cell markers in human and mouse. Nucleic acids research, 47(D1), D721-D728.
 
