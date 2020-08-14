@@ -10,6 +10,9 @@ Have to enable API [here](https://console.cloud.google.com/apis/library/sourcere
 
 Working....
 Come back here:
+
+https://cloud.google.com/cloud-build/docs/deploying-builds/deploy-firebase
+
 https://cloud.google.com/run/docs/continuous-deployment-with-cloud-build
 
 https://cloud.google.com/blog/products/serverless/introducing-cloud-run-button-click-to-deploy-your-git-repos-to-google-cloud
