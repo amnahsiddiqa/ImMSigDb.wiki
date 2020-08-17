@@ -9,7 +9,16 @@ Other Linked Datasets to discuss:
       * IRIS -2005---downloads Done
       * Etienne Becht-2016-
       * Gabriela Bindea--Immunity-2013
-      * Alexandra-Chloé Villani,2018--Science -scRNAseq--(R.Satija)--downloads Done
+      * Alexandra-Chloé Villani,2018--Science -scRNAseq--
+          
+           Alexandra-Chloé Villani ... Aviv Regev, and Nir Hacohen
+           Single-cell RNA-seq reveals new types of human blood dendritic cells, monocytes, and progenitors. Science, 356(6335).
+            DC1	CD141/CLEC9A
+            DC2	CD1C_A
+            DC3	CD1C_B
+            DC4	CD1C– CD141–
+            DC5	New population: AXL+SIGLEC6+
+            DC6	pDC
       
       To check:
       * Diego Calderon--Landscape of stimulation-responsive chromatin across diverse human immune cells--Nature Genetics--2019
