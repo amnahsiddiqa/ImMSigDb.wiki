@@ -1,5 +1,6 @@
     
 Module Numbers-- reference --Data
+
     28 / 2008 --Chaussabel D, Quinn C, Shen J, Patel P, Glaser C, Baldwin N, Stichweh D, Blankenship D, Li L, Munagala I, Bennett L. A modular analysis framework for blood genomics studies: application to systemic lupus erythematosus. Immunity. 2008 Jul 18;29(1):150-64.--Supplementarly File 2--influenza data used
 
 
