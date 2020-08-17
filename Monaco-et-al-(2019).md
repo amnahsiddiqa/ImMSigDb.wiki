@@ -13,6 +13,7 @@ Other Linked Datasets to discuss:
           
            Alexandra-Chloé Villani ... Aviv Regev, and Nir Hacohen
            Single-cell RNA-seq reveals new types of human blood dendritic cells, monocytes, and progenitors. Science, 356(6335).
+            1019 genes in 06 cell types 
             DC1	CD141/CLEC9A
             DC2	CD1C_A
             DC3	CD1C_B
