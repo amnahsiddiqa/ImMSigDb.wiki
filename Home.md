@@ -1,6 +1,6 @@
-Welcome to the GCPFirebase_ImmuneData wiki!
-## ImmuneData--Database
-ImmuneData is a NoSQL document-oriented database created using Cloud Firestore [Intro to Firestore](https://firebase.google.com/docs/firestore) or [wiki of this git repo](https://github.com/amnahsiddiqa/GCPFirebase_ImmuneData/wiki) .
+Welcome to the ImmFeSdb wiki!
+## ImmFeSdb
+ImmFeSdb is a NoSQL document-oriented database created using Cloud Firestore [Intro to Firestore](https://firebase.google.com/docs/firestore) or [wiki of this git repo](https://github.com/amnahsiddiqa/GCPFirebase_ImmuneData/wiki) .
 
 
 
