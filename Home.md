@@ -41,7 +41,7 @@ Click on the link to view whats on GCP for now!
 * Human Cell Atlas
 *  scRNA seq---Pipeline (GitHub--pipeline--working) ---prediction --data sets ---- using GRN inference algorithms 
 
-## Check scrNA seq Data here
+** Check scrNA seq Data here **
 https://www.ebi.ac.uk/gxa/sc/experiments
 
 ***
