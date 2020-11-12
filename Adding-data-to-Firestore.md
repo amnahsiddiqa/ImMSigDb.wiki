@@ -90,7 +90,7 @@ You have to activate your venv every time you start a new session explicitly by 
 
         $conda remove -n yourenvname -all
 
-## Fire Store add data (#section-1)
+## Fire Store add data (##section-1)
 
 Cloud Firestore is a NoSQL, document-oriented database. Unlike a SQL database, there are no tables or rows. Instead, you store data in documents, which are organized into collections.
 
