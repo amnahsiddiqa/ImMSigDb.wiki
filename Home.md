@@ -24,6 +24,7 @@ Click on the link to view whats on GCP for now!
 * Alexandra-Chloé Villani,2018--Science -scRNAseq--(Aviv Regev)-- Up on GCP
   (Single-cell RNA-seq reveals new types of human blood dendritic cells, monocytes, and progenitors)--Done
 * DICE  (Schmiedel BJ, Singh D, Madrigal A, Valdovino-Gonzalez AG, White BM, Zapardiel-Gonzalo J, Ha B, Altay G, Greenbaum JA, McVicker G, Seumois G. Impact of genetic polymorphisms on human immune cell gene expression. Cell. 2018 Nov 29;175(6):1701-15.)
+* Cell Atul Butte
   
 #### Staged 
 * Cell Pedia
