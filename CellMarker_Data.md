@@ -14,8 +14,13 @@ Four Downloaded Files From Source:
 
    4. Single cell markers	Cell markers derived from single-cell sequencing researches in human and mouse.	 --local filename **(SingleCellMarkers08062020.tsv)**
 
+##Data Collection strategy
 
-
+- publications only 
+three types of searches based on 
+- single cell data (published signatures for different cell types from supplementary files)
+- immunophenotyping, flow cytometry, immunostaining etc type of published articles
+- by handbooks or instruc- tion of website from 8 companies (BIO-Rad, Labome, BD biosciences, R&D Systems, BioLegend, abcam, Miltenyi Biotec and Thermo Fisher Scientific).
 
 ***
 ## Updates on GCP:
