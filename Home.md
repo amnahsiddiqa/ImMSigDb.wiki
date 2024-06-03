@@ -1,4 +1,3 @@
-Welcome to the ImmFeSdb wiki!
 ## ImMSigDb
 ImMSigDb is a NoSQL document-oriented database created using Cloud Firestore [Intro to Firestore](https://firebase.google.com/docs/firestore) or [wiki of this git repo](https://github.com/amnahsiddiqa/GCPFirebase_ImmuneData/wiki) .
 
@@ -6,7 +5,7 @@ ImMSigDb is a NoSQL document-oriented database created using Cloud Firestore [In
 
 We have three lists 
 - Served  (Up in Firestore - versioned )
-- Staged  (sitting there waiting to cleaned and go up in version)
+- Staged  (sitting there waiting to cleaned and go up)
 - Enstage (waiting to be staged- might need extraction) 
 
 Everything after enstage has a version and a model category (pathways, gene sets)
@@ -15,12 +14,12 @@ Everything after enstage has a version and a model category (pathways, gene sets
 
 #### Served
 Click on the link to view whats on GCP for now!
-* [InnateDB models](https://github.com/amnahsiddiqa/GCPFirebase_ImmuneData/wiki/InnateDBModels)-- Done --Details to add
-* [LI BTMs](https://github.com/amnahsiddiqa/GCPFirebase_ImmuneData/wiki/Li-BTMs)--Done --Details to add
-* [Chaussabel-Modules](https://github.com/amnahsiddiqa/GCPFirebase_ImmuneData/wiki/ChaussabelModules)--Done--Details to add
-* [CELL MARKER DB](https://github.com/amnahsiddiqa/GCPFirebase_ImmuneData/wiki/CellMarker_Data)--Done
-* [Monaco et al 2019](https://github.com/amnahsiddiqa/GCPFirebase_ImmuneData/wiki/Monaco-et-al-(2019))-- cell reports rna seq deconvolution data --Done details to add
-* IRIS -2005---Up on GCP
+* [InnateDB models]()
+* [LI BTMs]()
+* [Chaussabel-Modules]()
+* [CELL MARKER DB]()
+* [Monaco et al 2019]()
+* IRIS -2005
 * Alexandra-Chloé Villani,2018--Science -scRNAseq--(Aviv Regev)-- Up on GCP
   (Single-cell RNA-seq reveals new types of human blood dendritic cells, monocytes, and progenitors)--Done
 * DICE  (Schmiedel BJ, Singh D, Madrigal A, Valdovino-Gonzalez AG, White BM, Zapardiel-Gonzalo J, Ha B, Altay G, Greenbaum JA, McVicker G, Seumois G. Impact of genetic polymorphisms on human immune cell gene expression. Cell. 2018 Nov 29;175(6):1701-15.)
