@@ -13,10 +13,10 @@ All data after the enstaged phase is versioned control with assigned model categ
 
 
 ### Served in Current Data Release 
-**V 0.0.0:** Nine resources and ? genes sets updated.
+**V 0.0.0:** Eight resources updated.
 
 Click on the link to learn about the served datasets in current data release!
-* [InnateDB models](http://www.innatedb.com)
+
 * [LI BTMs](https://github.com/shuzhao-li/BTM)
 * [Chaussabel BTMs](https://www.nature.com/articles/s41467-021-24584-w)
 * [CELL MARKER DB](http://bio-bigdata.hrbmu.edu.cn/CellMarker1.0/submit.jsp)
@@ -28,7 +28,7 @@ Click on the link to learn about the served datasets in current data release!
 
 ### Staged 
 * Cell Pedia
-
+* [InnateDB models](http://www.innatedb.com)
 ### Enstaged 
 * Etienne Becht-2016
 * Gabriela Bindea--Immunity-2013
