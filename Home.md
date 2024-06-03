@@ -1,12 +1,12 @@
 Welcome to the ImmFeSdb wiki!
-## ImmFeSdb
-ImmFeSdb is a NoSQL document-oriented database created using Cloud Firestore [Intro to Firestore](https://firebase.google.com/docs/firestore) or [wiki of this git repo](https://github.com/amnahsiddiqa/GCPFirebase_ImmuneData/wiki) .
+## ImMSigDb
+ImMSigDb is a NoSQL document-oriented database created using Cloud Firestore [Intro to Firestore](https://firebase.google.com/docs/firestore) or [wiki of this git repo](https://github.com/amnahsiddiqa/GCPFirebase_ImmuneData/wiki) .
 
 
 
 We have three lists 
 - Served  (Up in Firestore - versioned )
-- Staged (sitting there waiting to cleaned and go up in version)
+- Staged  (sitting there waiting to cleaned and go up in version)
 - Enstage (waiting to be staged- might need extraction) 
 
 Everything after enstage has a version and a model category (pathways, gene sets)
