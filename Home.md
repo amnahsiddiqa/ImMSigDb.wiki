@@ -15,7 +15,7 @@ All data after the enstaged phase is versioned control with assigned model categ
 ### Served in Current Data Release 
 **V 0.0.0**
 
-Click on the link to view the served datasets in current data release!
+Click on the link to learn about the served datasets in current data release!
 * [InnateDB models](http://www.innatedb.com)
 * [LI BTMs](https://github.com/shuzhao-li/BTM)
 * [Chaussabel BTMs All three generations](https://www.nature.com/articles/s41467-021-24584-w)
