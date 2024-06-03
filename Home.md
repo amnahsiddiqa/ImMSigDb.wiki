@@ -18,7 +18,7 @@ All data after the enstaged phase is versioned control with assigned model categ
 Click on the link to learn about the served datasets in current data release!
 * [InnateDB models](http://www.innatedb.com)
 * [LI BTMs](https://github.com/shuzhao-li/BTM)
-* [Chaussabel BTMs All three generations](https://www.nature.com/articles/s41467-021-24584-w)
+* [Chaussabel BTMs](https://www.nature.com/articles/s41467-021-24584-w)
 * [CELL MARKER DB](http://bio-bigdata.hrbmu.edu.cn/CellMarker1.0/submit.jsp)
 * [Monaco et al 2019](https://pubmed.ncbi.nlm.nih.gov/30726743/)
 * [IRIS Cell markers](https://pubmed.ncbi.nlm.nih.gov/15789058/) 
