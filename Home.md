@@ -13,7 +13,7 @@ All data after the enstaged phase is versioned control with assigned model categ
 
 
 ### Served in Current Data Release 
-**V 0.0.0**
+**V 0.0.0:** Nine resources and ? genes sets updated.
 
 Click on the link to learn about the served datasets in current data release!
 * [InnateDB models](http://www.innatedb.com)
