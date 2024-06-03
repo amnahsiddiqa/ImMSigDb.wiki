@@ -4,7 +4,7 @@ ImMSigDb is a NoSQL document-oriented database created using Cloud Firestore [In
 
 We maintain three lists for data management:
 
-* ****Served:**** Data currently up in Firestore, versioned.
+* ****Served:**** Data currently up in Firestore, versioned. This data set will be bi-annually updated.
 * ****Staged:**** Data awaiting cleaning before being uploaded.
 * ****Enstaged:**** Data waiting to be staged, which may need extraction.
 
