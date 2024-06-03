@@ -11,7 +11,9 @@ All data after the enstaged phase is assigned a version and a model category (pa
 
 
 
-### Served in Current Data Release
+### Served in Current Data Release 
+**V0.0.0**
+
 Click on the link to view the served datasets in current data release!
 * [InnateDB models]()
 * [LI BTMs]()
