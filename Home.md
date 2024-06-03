@@ -19,7 +19,7 @@ Click on the link to learn about the served datasets in current data release!
 
 * [LI BTMs](https://github.com/shuzhao-li/BTM)
 * [Chaussabel BTMs](https://www.nature.com/articles/s41467-021-24584-w)
-* [CELL MARKER DB](http://bio-bigdata.hrbmu.edu.cn/CellMarker1.0/submit.jsp)
+* [CELL MARKER DB (Immune cells only)](http://bio-bigdata.hrbmu.edu.cn/CellMarker1.0/submit.jsp)
 * [Monaco et al 2019](https://pubmed.ncbi.nlm.nih.gov/30726743/)
 * [IRIS Cell markers](https://pubmed.ncbi.nlm.nih.gov/15789058/) 
 * [Villani et al,2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5775029/)
