@@ -15,17 +15,16 @@ All data after the enstaged phase is assigned a version and a model category (pa
 **V0.0.0**
 
 Click on the link to view the served datasets in current data release!
-* [InnateDB models]()
-* [LI BTMs]()
-* [Chaussabel-Modules]()
-* [CELL MARKER DB]()
-* [Monaco et al 2019]()
-* IRIS -2005
-* Alexandra-Chloé Villani,2018--Science -scRNAseq--(Aviv Regev)-- Up on GCP
-  (Single-cell RNA-seq reveals new types of human blood dendritic cells, monocytes, and progenitors)--Done
-* DICE  (Schmiedel BJ, Singh D, Madrigal A, Valdovino-Gonzalez AG, White BM, Zapardiel-Gonzalo J, Ha B, Altay G, Greenbaum JA, McVicker G, Seumois G. Impact of genetic polymorphisms on human immune cell gene expression. Cell. 2018 Nov 29;175(6):1701-15.)
-* Cell Atul Butte
-  
+* [InnateDB models](http://www.innatedb.com)
+* [LI BTMs](https://github.com/shuzhao-li/BTM)
+* [Chaussabel-Modules](https://www.nature.com/articles/s41467-021-24584-w)
+* [CELL MARKER DB](http://bio-bigdata.hrbmu.edu.cn/CellMarker1.0/submit.jsp)
+* [Monaco et al 2019](https://pubmed.ncbi.nlm.nih.gov/30726743/)
+* [IRIS Cell markers](https://pubmed.ncbi.nlm.nih.gov/15789058/) 
+* [Villani et al,2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5775029/)
+* [DICE Schmiedel et.al](https://dice-database.org)
+* [XCell](https://comphealth.ucsf.edu/app/xcell)
+
 ### Staged 
 * Cell Pedia
 
